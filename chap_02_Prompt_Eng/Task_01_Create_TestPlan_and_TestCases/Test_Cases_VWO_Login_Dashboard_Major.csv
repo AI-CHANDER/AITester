@@ -1,0 +1,19 @@
+Test Case ID,Test Area,Test Case Title,Priority,Preconditions,Test Steps,Expected Result,Phase,PRD Reference (Functional Requirement),Inference/Gap Note
+TC-MAJ-01,Login Process,Successful login with valid credentials,High,"Valid VWO account with correct email and password; login page loaded at app.vwo.com","1. Navigate to VWO login page
+2. Enter valid email address
+3. Enter valid password
+4. Click Sign In",User is authenticated and seamlessly transitioned to the main VWO dashboard with clear success indication,Phase 1,"Functional > Authentication System > Login Process: Primary Authentication - Email and password-based login with secure validation; Integration > VWO Core Platform: Seamless transition to main dashboard after successful authentication; Error Recovery Flow: Success Confirmation",None
+TC-MAJ-02,Login Process,Login with invalid credentials shows clear error,High,"Login page loaded","1. Enter a registered email with an incorrect password
+2. Click Sign In",Clear, actionable error message displayed; user is not authenticated; no unauthorized access,Phase 1,"Functional > Authentication System > User Input Validation: Error Handling - Clear, actionable error messages for failed authentication attempts; User Journey and Flow > Error Recovery Flow: Error Identification",None
+TC-MAJ-03,Password Management,Forgot password flow with secure token reset,High,"Forgot password flow available; registered email address","1. Click Forgot Password
+2. Enter registered email
+3. Submit request
+4. Check email and open reset link
+5. Set new password meeting complexity standards
+6. Log in with new password",Reset process runs with secure token generation; reset link delivered via email; login with the new password succeeds,Phase 1,"Functional > Authentication System > Password Management: Forgot Password Flow - Streamlined password reset process with secure token generation; Password Recovery - Multiple recovery options including email-based reset; Password Requirements - Enforced security standards",Token expiry duration not specified in PRD
+TC-MAJ-04,Security Specifications,Authentication data protected (HTTPS and rate limiting),High,"Network inspection tool available; rate limiting configuration active","1. Submit a login and inspect all requests/responses
+2. Submit multiple rapid failed login attempts beyond threshold
+3. Observe system response",SSL/TLS encryption enforced for all login communications with no plaintext authentication data; requests throttled against brute force attacks,Phase 1,"Technical > Security Specifications > Data Protection: HTTPS Enforcement - SSL/TLS encryption for all login communications; Compliance Standards: Rate Limiting - Protection against brute force attacks through request throttling; Success Metrics: Security Incidents - Zero successful brute force attacks",Rate-limit thresholds not specified in PRD
+TC-MAJ-05,User Journey and Flow,Returning user quick access to dashboard,High,"Previously authenticated user with remembered credentials option","1. Return to login page
+2. Use remembered credentials option
+3. Complete login",Streamlined login with remembered credentials enables quick access; user reaches the personalized VWO dashboard immediately,Phase 2,"User Journey and Flow > Returning User Experience: Quick Access - Streamlined login process with remembered credentials option; Dashboard Transition - Immediate access to personalized VWO dashboard; Existing Features: Remember Me Functionality",Persistent-session duration not specified in PRD
