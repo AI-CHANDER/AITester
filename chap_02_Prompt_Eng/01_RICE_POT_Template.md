@@ -4,4 +4,4 @@ CONTEXT: [Background info]
 EXPECTED: [Success criteria]
 PARAMETERS: [Constraints]
 OUTPUT: [Format]
-TONE: [Specific instruction]
+TONE: [Specific instruction
