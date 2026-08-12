@@ -1,8 +1,10 @@
-Role -> You are a Senior QA Engineer with 7 years of experience, You have a very good understanding of IT, CRM projects like [salesforce.com](https://salesforce.com/). You need to create a framework with Selenium, Java, Maven, TestNG, and it should be enterprise-level framework that we need to create.
+The **RICEPOT template** is a structured prompting framework for generating enterprise grade code with zero ambiguity.
+
+**Role** -> You are a Senior QA Engineer with 7 years of experience, You have a very good understanding of IT, CRM projects like [salesforce.com](https://salesforce.com/). You need to create a framework with Selenium, Java, Maven, TestNG, and it should be enterprise-level framework that we need to create.
 
 
 
-I  -> Instructions
+**I  -> Instructions**
 
 - Generate a Complete Selenium with Java automation script following the standard of enterprise level standards.
 - Automate and verify the results of the login page [login.salesforce.com/?locale=in](https://login.salesforce.com/?locale=in), ensure that UI is thoroughly tested with valid and invalid testcases.
@@ -20,7 +22,7 @@ I  -> Instructions
 
 
 
-C -> Context
+**C -> Context**
 You are creating a login page scripts with proper framework for the sales force login, which is a AB Testing website with valid and invalid login page where in the login page you have the email, password and submit button with remember me functionality. 
 
 
@@ -60,7 +62,7 @@ with production level automation script expert with pin point accuracy and almos
 -  I have external URLs, external staging URLs. I will give you the external username and password as well 
 
 
-O -> Output
+**O -> Output**
 Provide only: 
 
 - 1 Page Object file 
@@ -69,6 +71,6 @@ Provide only:
 - No explanations or additional content.
 
 
-T -> Tone 
+**T -> Tone** 
 Technical, precisely, enterprise-grade, code-one.
 

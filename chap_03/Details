@@ -1,0 +1,7 @@
+Prompt-VIBE coded solution (in the python)
+
+1.Fetch the JIRA
+2.Read the test case
+3.create the testcase using the 
+    a. local bionic model
+    b. Groq.com (gpt-oss 2.0 model) --Free cost

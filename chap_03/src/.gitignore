@@ -1,0 +1,5 @@
+# Secrets - never commit real credentials
+.env
+config_store.json
+__pycache__/
+*.pyc
